@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# OpenCore backup files
+EFI_Backup_*
+*.efi
+*.aml
+
+# System files
+*.tmp
+*.log
+__pycache__/
+
+# Large binary files
+*.dmg
+*.zip
+*.pkg
